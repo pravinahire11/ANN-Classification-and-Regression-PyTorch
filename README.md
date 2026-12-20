@@ -62,6 +62,8 @@ ANN-Classification-and-Regression-PyTorch/
 │
 ├── ANN_Classification.ipynb
 ├── ANN_Regression.ipynb
+├── DateFruit_Dataset.csv
+├── powerplant_data.csv
 ├── requirements.txt
 └── README.md
 ```
